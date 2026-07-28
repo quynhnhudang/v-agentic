@@ -1,0 +1,11 @@
+timestamp,equipment_id,equipment_type,parent_id,site_name,metric_name,metric_value,unit,raw_log_message
+2026-07-27T08:01:12Z,CELL-TWR-1042,CellTower,,Sweetwater-North,signal_strength,-98,dBm, WARN CellTower CELL-TWR-1042 signal degraded to -98 dBm
+2026-07-27T08:01:14Z,RTR-8891,Router,CELL-TWR-1042,Sweetwater-North,cpu_load,92,percent, ALERT Router RTR-8891 CPU load spiked to 92%
+2026-07-27T08:01:15Z,SW-2210,Switch,RTR-8891,Sweetwater-North,packet_loss,14.5,percent, ERROR Switch SW-2210 packet loss 14.5% on uplink port 3
+2026-07-27T08:01:20Z,SW-2211,Switch,RTR-8891,Sweetwater-North,packet_loss,0.2,percent,  INFO Switch SW-2211 nominal packet loss 0.2%
+2026-07-27T08:02:01Z,CELL-TWR-1043,CellTower,,Sweetwater-South,signal_strength,-71,dBm, INFO CellTower CELL-TWR-1043 signal nominal -71 dBm
+2026-07-27T08:02:05Z,RTR-8892,Router,CELL-TWR-1043,Sweetwater-South,cpu_load,45,percent, INFO Router RTR-8892 CPU load nominal 45%
+2026-07-27T08:03:11Z,SW-2210,Switch,RTR-8891,Sweetwater-North,temperature,78,celsius, WARN Switch SW-2210 chassis temperature elevated 78C
+2026-07-27T08:03:45Z,CELL-TWR-1042,CellTower,,Sweetwater-North,packet_loss,22.1,percent, CRITICAL CellTower CELL-TWR-1042 uplink packet loss 22.1% - possible fiber cut
+2026-07-27T08:04:00Z,RTR-8891,Router,CELL-TWR-1042,Sweetwater-North,latency_ms,340,ms, ALERT Router RTR-8891 latency spike 340ms
+2026-07-27T08:05:00Z,SW-2212,Switch,RTR-8892,Sweetwater-South,packet_loss,0.1,percent, INFO Switch SW-2212 nominal packet loss 0.1%

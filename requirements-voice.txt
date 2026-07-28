@@ -1,0 +1,14 @@
+# Install ONLY on the machine running src/voice.py (needs a real microphone).
+# Not required for the API gateway, agent engine, ETL, or tests.
+#
+#   pip install --upgrade pip setuptools wheel   # do this first
+#   pip install -r requirements-voice.txt
+#
+# openai-whisper 20231117 fails to build on modern pip because its legacy
+# setup.py build backend needs 'pkg_resources', which recent pip no longer
+# bundles by default. Upgrading setuptools first (above) fixes that, or use
+# a newer whisper release as pinned below, which builds cleanly either way.
+
+pyaudio==0.2.14
+openwakeword==0.6.0
+openai-whisper==20240930

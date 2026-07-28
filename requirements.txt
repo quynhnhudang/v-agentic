@@ -1,0 +1,35 @@
+# ---- AI / Agent Orchestration ----
+langchain==0.3.7
+langchain-openai==0.2.9
+langgraph==0.2.53
+openai==1.55.3
+
+# ---- Data & Databases ----
+pandas==2.2.3
+neo4j==5.26.0
+redis==5.2.0
+
+# ---- Backend / API ----
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.9.2
+pydantic-settings==2.6.1
+
+# ---- Voice / Edge AI (lightweight bits used everywhere) ----
+numpy==1.26.4
+requests==2.32.3
+# Heavy/native voice deps (pyaudio, openwakeword, openai-whisper) live in
+# requirements-voice.txt — install those ONLY on the machine actually
+# running voice.py (needs a microphone). Keeping them out of this file
+# keeps the Docker build and the core venv fast and avoids native build
+# failures on machines that never touch the mic.
+
+# ---- Machine Learning ----
+torch==2.5.1
+
+# ---- Dev / Test / Tooling ----
+pytest==8.3.3
+pytest-asyncio==0.24.0
+httpx==0.27.2
+python-dotenv==1.0.1
+tenacity==9.0.0
